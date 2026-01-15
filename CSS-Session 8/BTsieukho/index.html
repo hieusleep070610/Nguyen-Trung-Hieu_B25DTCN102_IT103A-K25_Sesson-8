@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navi">
+            <a href="">Trang chủ</a>
+            <a href="">Giới thiệu</a>
+            <a href="">Tính năng</a>
+            <a href="">Liên hệ</a>
+        </div>
+        <div class="banner">
+            <h1 class="head">ReactJS - Thư viện JavaScript hiện đại Xây dựng giao diện mạnh mẽ</h1>
+            <div class="sub_tittle">Khám phá sức mạnh của ReactJS với kiến trúc component-based và virtual DOM hiệu quả</div>
+            <div>
+                <button class="button_1"><a href="">Bắt đầu ngay</a></button>
+                <button class="button_2"><a href="">Tìm hiểu thêm</a></button>
+            </div>
+        </div>
+    </header>
+        <div>
+            <h2 class="intro">Giới Thiệu về ReactJS</h2>
+                <div>
+                    <span class="round"></span>
+                    <span class="intro_1"><b>Giờ làm việc:</b></span>
+                </div>
+                <div class="intro_2">8:00 - 22:00 (Tất cả các ngày trong tuần )</div>
+                <div>
+                    <span class="round"></span>
+                    <span class="intro_1"><b>Phạm vi hỡ trợ:</b></span></div>
+                <div class="intro_2"><del>Toàn quốc - Hỡ trợ học tập trực tuyến</del></div>
+        </div>
+        <div class="content">
+            <p>ReactJS là thư viện JavaScript mã nguồn mở được phát triển 
+                bởi Facebook, chuyên dùng dể xây dựng giao diện người dùng tương tác cao.
+                 Với kiến trúc component-based, ReactJS giúp lập trình viên tạo ra các ứng
+                dụng web phức tạp một cách dễ dàng và hiệu quả. ReactJS sử dụng Visual DOM
+                để tối ưu hiệu năng, cho phép cập nhật giao diện nhanh chóng và mượt mà mà 
+                không cần reload toàn bộ trang web.
+            </p>
+        </div>
+        <div class="picture">
+            <h2 class="head_pic">Các dự án sử dụng ReactJS</h2>
+            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=300&fit=crop" alt="">
+            <img src="https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=400&h=300&fit=crop" alt="">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=300&fit=crop" alt="">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop" alt="">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop" alt="">
+        </div>
+        <div>
+            <h2 class="head_fea">Tính năng nổi bật của ReactJS</h2>
+            <div class="feature">
+                <h3 class="head3">Component-Based Architecture</h3>
+                <p>Xây dựng ứng dụng từ các component độc lập, có thể tái sử dụng. Mỗi component quản lý state riêng và kết hợp lại tạo thành giao diện phức tạp</p>
+                <span class="child">🔧</span>
+            </div>
+            <div class="feature">
+                <h3 class="head3">Virtual DOM</h3>
+                <p>Sử dụng Virtual DOM để tối ưu hiệu năng. React chỉ cập nhật những phần thay đổi thực sự trên giao diện, giúp ứng dụng chạy nhanh hơn.</p>
+                <span class="child">🔨</span>
+            </div>
+            <div class="feature">
+                <h3 class="head3">JSX Syntax</h3>
+                <p>Cú pháp JSX cho phép viết HTML trong JavaScript một cách tự nhiên, dễ đọc và dễ bảo trì code hơn.</p>
+                <span class="child">🎨</span>
+            </div>
+            <div class="feature">
+                <h3 class="head3">One-Way Data Binding</h3>
+                <p>Luồng dữ liệu một chiều giúp code dễ debug và kiểu soát. Dữ liệu truyền từ component cha xuống component con thông qua props</p>
+                <span class="child">⚙️</span>
+            </div>
+            <div class="feature">
+                <h3 class="head3">Rich Ecosystem</h3>
+                <p>Hệ sinh thái phong phú với hàng ngàn thư viện hỗ trợ như Redux, React Router, Material-UI giúp phát triển ứng dụng nhanh chóng.</p>
+                <span class="child">🔍</span>
+            </div>
+        </div>
+        <div>
+            <h2 class="head_fea">Đăng ký học ReactJS</h2>
+            <form action="" method="post" class="form">
+                <div><label class="label" for="">Họ tên:</label></div>
+                <div><input class="input" type="text" name="name" placeholder="Nhập tên của bạn" required ></div>
+                <div><label class="label" for="">Email:</label></div>
+                <div><input class="input" type="email" placeholder="email@example.com" required></div>
+                <div><label class="label" for="">Phiên bản phổ bạn thích</label></div>
+                <div><input type="radio" name="version" value="tradition">Class Component (truyền thống)</div>
+                <div><input type="radio" name="version" value="modern" checked>Functional Component với Hooks (hiện đại)</div>
+                <div><label class="label" for="">Mức độ học vấn:</label></div>
+                <div>
+                    <select class="input" name="" id="">
+                        <option value="tb">Trung bình</option>
+                        <option value="trungcap">Trung Cấp</option>
+                        <option value="caodang">Cao Đẳng</option>
+                        <option value="daihoc" selected>Đại học</option>
+                        <option value="predaihoc">Sau đại học</option>
+                    </select>
+                </div>
+                <div><label class="label" for="">Framework/Library quan tâm (chọn nhiều):</label></div>
+                <div><input type="checkbox" name="type" value="redux">Redux - Quản lý state</div>
+                <div><input type="checkbox" name="type" value="React" checked>React Router - Điều hướng</div>
+                <div><input type="checkbox" name="type" value="UI">Material-UI - Thư viện UI</div>
+                <div><input type="checkbox" name="type" value="Framework" checked>Next.js - Framework SSR</div>
+                <div><input type="checkbox" name="type" value="JavaScript">TypeScript - Typed JavaScript</div>
+                <div><label class="label" for="">Ý kiến hoặc góp ý của bạn:</label></div>
+                <div><textarea class="input" name="note" id="" placeholder="Bạn nghĩ sao về ReactJS"></textarea></div>
+                <div class="button_3"><button>Gửi Đăng Ký</button></div>
+            </form>
+        </div>
+        <div class="table">
+            <h2 class="head_tab">Lợi ích khi học ReactJS</h2>
+            <div class="luuy">
+                <p>⚡ ReactJS là công nghệ quan trọng nhất để trở thành Front-end Developer chuyên nghiệp</p>
+            </div>
+            <div class="maintable">
+                <table cellspacing="0">
+                    <tr class="table-head">
+                        <th>STT</th>
+                        <th>Lợi ích</th>
+                        <th>Mô tả chi tiết</th>
+                        <th>Ứng dụng thực tế</th>
+                    </tr>
+                    <tr>
+                        <td class="le">1</td>
+                        <td class="le">Hiệu năng cao</td>
+                        <td class="le">Virtual DOM và reconciliation algorithm</td>
+                        <td class="le">Ứng dụng web tương tác mượt mà</td>
+                    </tr>
+                    <tr>
+                        <td class="chan">2</td>
+                        <td class="chan">Dễ học dễ sử dụng</td>
+                        <td class="chan">Cú pháp đơn giản, tài liệu phong phú</td>
+                        <td class="chan">Tiêt kiệm thời gian phát triển</td>
+                    </tr>
+                    <tr>
+                        <td class="le">3</td>
+                        <td class="le">Component tái sử dụng</td>
+                        <td class="le">Xây dựng UI từ các component độc lập</td>
+                        <td class="le">Code sạch, dễ bảo trì và mở rộng</td>
+                    </tr>
+                    <tr>
+                        <td class="chan">4</td>
+                        <td class="chan">Cộng đồng lớn mạnh</td>
+                        <td class="chan">Hàng triệu developer trên toàn thế giới</td>
+                        <td class="chan">Dễ tìm giải pháp và hỗ trợ</td>
+                    </tr>
+                    <tr>
+                        <td class="le">5</td>
+                        <td class="le">React Native</td>
+                        <td class="le">Phát triển app mobile với cùng kiến thức</td>
+                        <td class="le">Một kỹ năng, nhiều nền tảng</td>
+                    </tr>
+                    <tr>
+                        <td class="chan">6</td>
+                        <td class="chan">Cơ hội việc làm cao</td>
+                        <td class="chan">Nhu cầu tuyển dụng lơn, lương cao</td>
+                        <td class="chan">Định hướng nghề nghiệp rõ ràng</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <div class="foot">
+            <h3 class="foot-1">ReactJS Learning Platform</h3>
+            <p class="foot-2">Nền tảng học ReactJS toàn diện với giáo trình từ cơ bản đến nâng cao</p>
+            <p class="foot-2">Liên hệ: contact@reactjs-learn.com | Hotline: 1900-xxxx</p>
+            <hr>
+            <p class="foot-1">© 2026 ReactJS Learning Platform. All rights reserved.</p>
+        </div>
+</body>
+</html>
